@@ -32,6 +32,10 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# google drive auth tokens (created by import-recipes script)
+.google-token.json
 
 # vercel
 .vercel

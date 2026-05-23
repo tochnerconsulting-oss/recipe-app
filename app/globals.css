@@ -1,26 +1,43 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-cream: #fafaf7;
+  --color-cream-dark: #f1efe9;
+  --color-warm-100: #f6f1ea;
+  --color-warm-200: #e7dfd1;
+  --color-warm-300: #d1c6b2;
+  --color-warm-700: #7a6d56;
+  --color-accent: #8a5a3b;
+  --color-accent-dark: #6d4429;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #fafaf7;
+  color: #1c1a17;
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+/* Prevent iOS zoom-on-focus for inputs/selects */
+input,
+select,
+textarea {
+  font-size: 16px;
+}
+
+/* Custom scrollbar for filter chip rows */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
